@@ -90,7 +90,7 @@ The project generates:
 1. Clone this repository.
 
 ```bash
-git clone 
+git clone https://github.com/shubhamfunde02/Real-Estate-Data-Automation
 ```
 
 2. Install the required libraries.
